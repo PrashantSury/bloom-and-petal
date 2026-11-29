@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #faf7f2;
+  --foreground: #2c2420;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+}
+
+::selection {
+  background: #e8c4cc;
+  color: #2c2420;
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center rounded-full bg-ink px-7 py-3 text-[11px] uppercase tracking-[0.2em] text-cream transition hover:bg-rose-deep;
+  }
+  .btn-ghost {
+    @apply inline-flex items-center justify-center rounded-full border border-ink px-7 py-3 text-[11px] uppercase tracking-[0.2em] text-ink transition hover:bg-ink hover:text-cream;
+  }
+  .field {
+    @apply w-full rounded-2xl border border-rose-soft bg-white px-4 py-3 text-sm outline-none transition focus:border-gold;
+  }
+  .label {
+    @apply mb-1.5 block text-[11px] uppercase tracking-[0.16em] text-muted;
+  }
+}
+
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  opacity: 1;
+}
