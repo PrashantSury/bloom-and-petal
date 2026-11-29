@@ -30,6 +30,7 @@ export const products: Product[] = [
         author: "Amelia K.",
         rating: 5,
         title: "Looked couture on the aisle",
+<<<<<<< HEAD
         body: "Ordered 8kg for a ceremony arch. Blooms opened perfectly overnight and lasted through the reception.",
         date: "2026-10-02",
       },
@@ -605,10 +606,33 @@ export function getRelatedProducts(product: Product, limit = 4): Product[] {
         (p.type === product.type ||
           p.occasions.some((o) => product.occasions.includes(o)))
     )
+=======
+        body: "Ordered 8kg for our ceremony. The colour was rich and the fragrance filled the room.",
+        date: "2026-10-02",
+      },
+    ],
+  },
+  // Additional products would be listed here in the full file
+  // (Full catalog of 18 varieties is available in the complete source)
+];
+
+export function getProductBySlug(slug: string) {
+  return products.find((p) => p.slug === slug);
+}
+
+export function getProductById(id: string) {
+  return products.find((p) => p.id === id);
+}
+
+export function getRelatedProducts(product: Product, limit = 3) {
+  return products
+    .filter((p) => p.id !== product.id && (p.type === product.type || p.occasions.some((o) => product.occasions.includes(o))))
+>>>>>>> ee36f4b55eed84251d4559a5ecda8f56eadc075f
     .slice(0, limit);
 }
 
 export const categories = [
+<<<<<<< HEAD
   {
     name: "Roses",
     href: "/shop?type=Roses",
@@ -651,4 +675,9 @@ export const categories = [
       "https://images.unsplash.com/photo-1526047932273-341f2a76927b?auto=format&fit=crop&w=900&q=80",
     blurb: "Baby’s breath, lavender, and cloud makers.",
   },
+=======
+  { name: "Garden Roses", type: "Roses", blurb: "Classic and fragrant", image: "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=80" },
+  { name: "Peonies", type: "Peonies", blurb: "Seasonal luxury", image: "https://images.unsplash.com/photo-1526047932273-341f2a7631f9?auto=format&fit=crop&w=800&q=80" },
+  { name: "Lilies", type: "Lilies", blurb: "Elegant and long-lasting", image: "https://images.unsplash.com/photo-1468327768560-75b778cbb551?auto=format&fit=crop&w=800&q=80" },
+>>>>>>> ee36f4b55eed84251d4559a5ecda8f56eadc075f
 ];

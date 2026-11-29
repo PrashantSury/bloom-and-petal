@@ -1,3 +1,7 @@
 {
+<<<<<<< HEAD
   "extends": ["next/core-web-vitals", "next/typescript"]
+=======
+  "extends": "next/core-web-vitals"
+>>>>>>> ee36f4b55eed84251d4559a5ecda8f56eadc075f
 }
