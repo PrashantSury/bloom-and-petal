@@ -206,7 +206,7 @@ export const products: Product[] = [
         id: "r7",
         author: "Maya R.",
         rating: 5,
-        title: "Looks like a $400 bouquet",
+        title: "Looks like a luxury boutique bouquet",
         body: "Ordered 2kg for a dinner party. Arranged itself. Guests asked for the florist’s name.",
         date: "2026-11-12",
       },

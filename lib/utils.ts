@@ -1,9 +1,11 @@
 import { DELIVERY_FEE, FREE_DELIVERY_THRESHOLD } from "./constants";
+import { getCountryConfig } from "./locale";
 
 export function formatPrice(amount: number): string {
-  return new Intl.NumberFormat("en-US", {
+  const { locale, currency } = getCountryConfig();
+  return new Intl.NumberFormat(locale, {
     style: "currency",
-    currency: "USD",
+    currency,
   }).format(amount);
 }
 

@@ -5,6 +5,7 @@ import { useSearchParams, useRouter } from "next/navigation";
 import { products } from "@/lib/products";
 import { ProductCard } from "@/components/ProductCard";
 import { FLOWER_COLORS, FLOWER_TYPES, OCCASIONS } from "@/lib/constants";
+import { formatPrice } from "@/lib/utils";
 import { Occasion } from "@/lib/types";
 import { Suspense } from "react";
 
@@ -98,7 +99,7 @@ function ShopInner() {
             </select>
           </div>
           <div>
-            <label className="label">Max price / kg · ${max || 200}</label>
+            <label className="label">Max price / kg · {formatPrice(max || 200)}</label>
             <input
               type="range"
               min={15}
