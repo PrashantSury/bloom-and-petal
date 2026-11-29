@@ -10,9 +10,9 @@ export const products: Product[] = [
       "Our signature Red Garden Roses are sourced at dawn from partner estates. Each stem is selected for petal density, vase life, and that unmistakable old-rose fragrance. Sold by the kilogram so you can build bridal arches, hotel installations, or an intimate table setting with the same farm-fresh quality.",
     pricePerKg: 48,
     images: [
-      "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=1400&q=80",
-      "https://images.unsplash.com/photo-1455659817273-f68b889375d0?auto=format&fit=crop&w=1400&q=80",
-      "https://images.unsplash.com/photo-1496062031456-07b21da7eb2d?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1551923922-a0d2cccc164b?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1516565349308-c76fe36a115c?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1546370870-b58ca161d476?auto=format&fit=crop&w=1400&q=80"
     ],
     type: "Roses",
     color: "Red",
@@ -52,9 +52,9 @@ export const products: Product[] = [
       "Ivory Garden Roses are the quiet luxury of a white wedding. Tight centers, ruffled outer petals, and a champagne glow that photographs beautifully in daylight and candlelight. Ideal for bridal work, sympathy arrangements, and refined hotel lobbies.",
     pricePerKg: 52,
     images: [
-      "https://images.unsplash.com/photo-1559563362-c667ba5f5480?auto=format&fit=crop&w=1400&q=80",
-      "https://images.unsplash.com/photo-1468327768560-75b603c41037?auto=format&fit=crop&w=1400&q=80",
-      "https://images.unsplash.com/photo-1526047932273-341f2a76927b?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1486639107311-064febaff1c5?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1592401883513-fa24b4090580?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1575119437835-e574de972888?auto=format&fit=crop&w=1400&q=80"
     ],
     type: "Roses",
     color: "White",
@@ -86,9 +86,9 @@ export const products: Product[] = [
       "These blush peonies arrive in cool, hydrated crates at peak bud. Give them a day and they open into generous, silk-petal bowls. We sell them by the kilogram during peak season so event designers can fill large installations without mixing lots.",
     pricePerKg: 86,
     images: [
-      "https://images.unsplash.com/photo-1490750967868-88aa4c6bcb24?auto=format&fit=crop&w=1400&q=80",
-      "https://images.unsplash.com/photo-1520763185298-1b434c919102?auto=format&fit=crop&w=1400&q=80",
-      "https://images.unsplash.com/photo-1468327768560-75b603c41037?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1591767134753-0d1dffd53d6d?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1565889673228-c963fae33465?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1563730085033-0bd8b0eed837?auto=format&fit=crop&w=1400&q=80"
     ],
     type: "Peonies",
     color: "Pink",
@@ -120,9 +120,8 @@ export const products: Product[] = [
       "Casablanca lilies are chosen for large, unblemished trumpets and strong stems. They are a florist staple for sympathy work and modern white wedding designs. Sold by the kilogram so you can scale from a single statement vase to a full chapel installation.",
     pricePerKg: 39,
     images: [
-      "https://images.unsplash.com/photo-1508610048659-a06b669e3321?auto=format&fit=crop&w=1400&q=80",
-      "https://images.unsplash.com/photo-1468327768560-75b603c41037?auto=format&fit=crop&w=1400&q=80",
-      "https://images.unsplash.com/photo-1487530811176-3780de880c43?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1580595999172-787970a962d8?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1504371026191-abad3ff09b19?auto=format&fit=crop&w=1400&q=80"
     ],
     type: "Lilies",
     color: "White",
@@ -154,9 +153,9 @@ export const products: Product[] = [
       "Stargazers bring theatre to any arrangement. Speckled petals, strong fragrance, and a jewel-tone heart. We recommend them for birthdays, hotel suites, and celebratory installations where a little drama is welcome.",
     pricePerKg: 41,
     images: [
-      "https://images.unsplash.com/photo-1468327768560-75b603c41037?auto=format&fit=crop&w=1400&q=80",
-      "https://images.unsplash.com/photo-1455659817273-f68b889375d0?auto=format&fit=crop&w=1400&q=80",
-      "https://images.unsplash.com/photo-1487530811176-3780de880c43?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1564067424130-2dff1076f1a6?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1587176917898-1ddae83433ab?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1588072741342-5815c198e4aa?auto=format&fit=crop&w=1400&q=80"
     ],
     type: "Lilies",
     color: "Pink",
@@ -188,9 +187,9 @@ export const products: Product[] = [
       "Our atelier mix is composed each morning: garden roses, ranunculus, spray fillers, and a whisper of greenery. It is the easiest way to bring a florist’s hand into your home or event without a custom consult. The mix changes with the market, always in a romantic palette.",
     pricePerKg: 36,
     images: [
-      "https://images.unsplash.com/photo-1487530811176-3780de880c43?auto=format&fit=crop&w=1400&q=80",
-      "https://images.unsplash.com/photo-1496062031456-07b21da7eb2d?auto=format&fit=crop&w=1400&q=80",
-      "https://images.unsplash.com/photo-1526047932273-341f2a76927b?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1487528699198-88d79d72479f?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1553605379-9221b132f0ac?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1571262029256-422b06d2cd05?auto=format&fit=crop&w=1400&q=80"
     ],
     type: "Mixed Bouquets",
     color: "Mixed",
@@ -222,9 +221,9 @@ export const products: Product[] = [
       "Market-fresh sunflowers with broad faces and strong, woody stems. Perfect for birthday installations, autumn tables, and farm-to-table events. Sold by the kilogram so you can fill galvanized buckets or line a long harvest table.",
     pricePerKg: 24,
     images: [
-      "https://images.unsplash.com/photo-1597848212624-e6d5ae1ba0ba?auto=format&fit=crop&w=1400&q=80",
-      "https://images.unsplash.com/photo-1470509035503-52d0b4710be5?auto=format&fit=crop&w=1400&q=80",
-      "https://images.unsplash.com/photo-1508610048659-a06b669e3321?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1591206827854-959224a2c8d8?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1598364170688-8019081b09cf?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1533324268742-60b233802eef?auto=format&fit=crop&w=1400&q=80"
     ],
     type: "Seasonal",
     color: "Yellow",
@@ -256,9 +255,9 @@ export const products: Product[] = [
       "Long-lasting phalaenopsis stems with evenly spaced blooms and unblemished petals. These are a favourite for luxury retail, weddings, and condolence pieces that need presence without fuss. Handle gently; we pack them in rigid sleeves.",
     pricePerKg: 98,
     images: [
-      "https://images.unsplash.com/photo-1566404791232-af9fe0ae8f8b?auto=format&fit=crop&w=1400&q=80",
-      "https://images.unsplash.com/photo-1526047932273-341f2a76927b?auto=format&fit=crop&w=1400&q=80",
-      "https://images.unsplash.com/photo-1468327768560-75b603c41037?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1566553253535-64c91138b407?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1577378978713-9bebf3db8312?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1544435673-2ce381eb28b9?auto=format&fit=crop&w=1400&q=80"
     ],
     type: "Exotic",
     color: "White",
@@ -290,9 +289,9 @@ export const products: Product[] = [
       "Hydrangeas are sold by the kilogram because volume is the point. Each head is a bouquet on its own. We hydrate them overnight and ship with water tubes so they arrive plump, not papery. Use them to build quickly for events.",
     pricePerKg: 34,
     images: [
-      "https://images.unsplash.com/photo-1530092285049-1c42085fd395?auto=format&fit=crop&w=1400&q=80",
-      "https://images.unsplash.com/photo-1490750967868-88aa4c6bcb24?auto=format&fit=crop&w=1400&q=80",
-      "https://images.unsplash.com/photo-1487530811176-3780de880c43?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1498480086004-2400bd8c3663?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1568569028904-e025582d50a8?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1438268056692-f9603ecc1def?auto=format&fit=crop&w=1400&q=80"
     ],
     type: "Seasonal",
     color: "Purple",
@@ -325,8 +324,8 @@ export const products: Product[] = [
     pricePerKg: 29,
     images: [
       "https://images.unsplash.com/photo-1520763185298-1b434c919102?auto=format&fit=crop&w=1400&q=80",
-      "https://images.unsplash.com/photo-1490750967868-88aa4c6bcb24?auto=format&fit=crop&w=1400&q=80",
-      "https://images.unsplash.com/photo-1455659817273-f68b889375d0?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1525832571522-32470178c177?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1587048274773-ef9627dfcbd4?auto=format&fit=crop&w=1400&q=80"
     ],
     type: "Seasonal",
     color: "Pink",
@@ -358,9 +357,7 @@ export const products: Product[] = [
       "Forget the old reputation. These heritage carnations have dense, couture ruffles and a clove-like scent. They are workhorses for large-scale design: inexpensive per kilogram, long-lasting, and beautiful en masse.",
     pricePerKg: 18,
     images: [
-      "https://images.unsplash.com/photo-1582794543139-8ac9cb0f7b11?auto=format&fit=crop&w=1400&q=80",
-      "https://images.unsplash.com/photo-1487530811176-3780de880c43?auto=format&fit=crop&w=1400&q=80",
-      "https://images.unsplash.com/photo-1496062031456-07b21da7eb2d?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1568120441913-87c388fecfc6?auto=format&fit=crop&w=1400&q=80"
     ],
     type: "Seasonal",
     color: "Pink",
@@ -392,9 +389,8 @@ export const products: Product[] = [
       "Premium, well-branched baby’s breath — not the sparse supermarket bunches. Use it to soften bridal work, build clouds for photo moments, or wrap simply with silk ribbon. Extremely efficient by the kilogram.",
     pricePerKg: 16,
     images: [
-      "https://images.unsplash.com/photo-1526047932273-341f2a76927b?auto=format&fit=crop&w=1400&q=80",
-      "https://images.unsplash.com/photo-1487530811176-3780de880c43?auto=format&fit=crop&w=1400&q=80",
-      "https://images.unsplash.com/photo-1559563362-c667ba5f5480?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1569255542404-e8a5ef4bf4b0?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1547066334-f5ba170a7463?auto=format&fit=crop&w=1400&q=80"
     ],
     type: "Fillers",
     color: "White",
@@ -426,9 +422,9 @@ export const products: Product[] = [
       "Ranunculus are the jewellery of spring. Ours are tissue-grade, with many layers and a slightly closed centre so they open on your timeline. A favourite for bridal bouquets and intimate anniversary tables.",
     pricePerKg: 64,
     images: [
-      "https://images.unsplash.com/photo-1468327768560-75b603c41037?auto=format&fit=crop&w=1400&q=80",
-      "https://images.unsplash.com/photo-1490750967868-88aa4c6bcb24?auto=format&fit=crop&w=1400&q=80",
-      "https://images.unsplash.com/photo-1520763185298-1b434c919102?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1551816871-879ede706be3?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1587725544937-fd2170a5b8b6?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1461005490174-1d69ffda0669?auto=format&fit=crop&w=1400&q=80"
     ],
     type: "Seasonal",
     color: "Orange",
@@ -460,9 +456,7 @@ export const products: Product[] = [
       "These anthuriums have a lacquered finish and a long vase life. They read contemporary and tropical without being loud. Excellent for boutique windows, modern weddings, and any design that needs a graphic silhouette.",
     pricePerKg: 72,
     images: [
-      "https://images.unsplash.com/photo-1610397648930-477b8c7f0943?auto=format&fit=crop&w=1400&q=80",
-      "https://images.unsplash.com/photo-1566404791232-af9fe0ae8f8b?auto=format&fit=crop&w=1400&q=80",
-      "https://images.unsplash.com/photo-1487530811176-3780de880c43?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1550947176-5fe5e0746a8f?auto=format&fit=crop&w=1400&q=80"
     ],
     type: "Exotic",
     color: "Red",
@@ -495,8 +489,8 @@ export const products: Product[] = [
     pricePerKg: 22,
     images: [
       "https://images.unsplash.com/photo-1499002238440-d264edd596ec?auto=format&fit=crop&w=1400&q=80",
-      "https://images.unsplash.com/photo-1530092285049-1c42085fd395?auto=format&fit=crop&w=1400&q=80",
-      "https://images.unsplash.com/photo-1487530811176-3780de880c43?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1451336819701-5a83f6534292?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1468698940228-771d27066d31?auto=format&fit=crop&w=1400&q=80"
     ],
     type: "Fillers",
     color: "Purple",
@@ -528,9 +522,9 @@ export const products: Product[] = [
       "Heirloom chrysanthemums with incurved petals and unexpected colour — rust, blush, and antique gold. They are the backbone of autumn editorial work and last remarkably well in heat. Order extra kilograms for large ground meadows.",
     pricePerKg: 26,
     images: [
-      "https://images.unsplash.com/photo-1508610048659-a06b669e3321?auto=format&fit=crop&w=1400&q=80",
-      "https://images.unsplash.com/photo-1470509035503-52d0b4710be5?auto=format&fit=crop&w=1400&q=80",
-      "https://images.unsplash.com/photo-1597848212624-e6d5ae1ba0ba?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1437010302401-bffaaca5520c?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1589914748897-1bd1b6bff4bd?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1520293545326-4880baf201d3?auto=format&fit=crop&w=1400&q=80"
     ],
     type: "Seasonal",
     color: "Orange",
@@ -562,9 +556,9 @@ export const products: Product[] = [
       "King protea is our most architectural exotic. Each head is a centrepiece. We source them with tight inner crowns so they travel well and open slowly. A little goes a long way — start with 0.5kg if you are designing for a private table.",
     pricePerKg: 88,
     images: [
-      "https://images.unsplash.com/photo-1610397648930-477b8c7f0943?auto=format&fit=crop&w=1400&q=80",
-      "https://images.unsplash.com/photo-1566404791232-af9fe0ae8f8b?auto=format&fit=crop&w=1400&q=80",
-      "https://images.unsplash.com/photo-1597848212624-e6d5ae1ba0ba?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1588334208636-0575ad040cb6?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1588334208028-8b5f525f6a5d?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1565770479344-06a31ef2780d?auto=format&fit=crop&w=1400&q=80"
     ],
     type: "Exotic",
     color: "Pink",
@@ -613,21 +607,21 @@ export const categories = [
     name: "Roses",
     href: "/shop?type=Roses",
     image:
-      "https://images.unsplash.com/photo-1455659817273-f68b889375d0?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1551923922-a0d2cccc164b?auto=format&fit=crop&w=900&q=80",
     blurb: "Garden and classic roses, sold by the kilo.",
   },
   {
     name: "Lilies",
     href: "/shop?type=Lilies",
     image:
-      "https://images.unsplash.com/photo-1508610048659-a06b669e3321?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1580595999172-787970a962d8?auto=format&fit=crop&w=900&q=80",
     blurb: "Casablanca and stargazer stems.",
   },
   {
     name: "Mixed Bouquets",
     href: "/shop?type=Mixed%20Bouquets",
     image:
-      "https://images.unsplash.com/photo-1487530811176-3780de880c43?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1487528699198-88d79d72479f?auto=format&fit=crop&w=900&q=80",
     blurb: "Atelier mixes composed each morning.",
   },
   {
@@ -641,14 +635,14 @@ export const categories = [
     name: "Exotic",
     href: "/shop?type=Exotic",
     image:
-      "https://images.unsplash.com/photo-1566404791232-af9fe0ae8f8b?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1588334208636-0575ad040cb6?auto=format&fit=crop&w=900&q=80",
     blurb: "Orchids, protea, and architectural stems.",
   },
   {
     name: "Fillers",
     href: "/shop?type=Fillers",
     image:
-      "https://images.unsplash.com/photo-1526047932273-341f2a76927b?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1569255542404-e8a5ef4bf4b0?auto=format&fit=crop&w=900&q=80",
     blurb: "Baby’s breath, lavender, and cloud makers.",
   },
 ];

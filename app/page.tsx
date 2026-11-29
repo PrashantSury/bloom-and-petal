@@ -35,7 +35,7 @@ export default function HomePage() {
         </div>
         <div className="relative aspect-[4/5] overflow-hidden rounded-[2.5rem] shadow-soft md:aspect-[5/6]">
           <Image
-            src="https://images.unsplash.com/photo-1496062031456-07b21da7eb2d?auto=format&fit=crop&w=1600&q=80"
+            src="https://images.unsplash.com/photo-1516565349308-c76fe36a115c?auto=format&fit=crop&w=1600&q=80"
             alt="A lush arrangement of garden roses"
             fill
             priority

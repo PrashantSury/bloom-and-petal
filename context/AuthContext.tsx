@@ -65,7 +65,7 @@ const demoOrders: Order[] = [
         productId: "p-ivory-roses",
         name: "Ivory Garden Roses",
         image:
-          "https://images.unsplash.com/photo-1559563362-c667ba5f5480?auto=format&fit=crop&w=400&q=80",
+          "https://images.unsplash.com/photo-1486639107311-064febaff1c5?auto=format&fit=crop&w=400&q=80",
         kg: 2,
         unitPrice: 52,
         subtotal: 104,
@@ -98,7 +98,7 @@ const demoOrders: Order[] = [
         productId: "p-blush-peonies",
         name: "Blush Peonies",
         image:
-          "https://images.unsplash.com/photo-1490750967868-88aa4c6bcb24?auto=format&fit=crop&w=400&q=80",
+          "https://images.unsplash.com/photo-1591767134753-0d1dffd53d6d?auto=format&fit=crop&w=400&q=80",
         kg: 1.5,
         unitPrice: 86,
         subtotal: 129,

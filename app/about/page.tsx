@@ -13,7 +13,7 @@ export default function AboutPage() {
       </p>
       <div className="relative mt-10 aspect-[16/8] overflow-hidden rounded-[2rem]">
         <Image
-          src="https://images.unsplash.com/photo-1487530811176-3780de880c43?auto=format&fit=crop&w=1600&q=80"
+          src="https://images.unsplash.com/photo-1553605379-9221b132f0ac?auto=format&fit=crop&w=1600&q=80"
           alt="Bloom & Petal atelier"
           fill
           className="object-cover"
