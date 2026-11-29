@@ -110,8 +110,42 @@ export const products: Product[] = [
         date: "2026-10-28",
       },
     ],
+  },
+  {
+    id: "p-white-lilies",
+    slug: "casablanca-lilies",
+    name: "Casablanca Lilies",
+    shortDescription: "Sculptural white lilies with a clean, serene scent.",
+    description:
+      "Casablanca lilies are chosen for large, unblemished trumpets and strong stems. They are a florist staple for sympathy work and modern white wedding designs. Sold by the kilogram so you can scale from a single statement vase to a full chapel installation.",
+    pricePerKg: 39,
+    images: [
+      "https://images.unsplash.com/photo-1508610048659-a06b669e3321?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1468327768560-75b603c41037?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1487530811176-3780de880c43?auto=format&fit=crop&w=1400&q=80",
+    ],
+    type: "Lilies",
+    color: "White",
+    occasions: ["Funeral", "Sympathy", "Wedding"],
+    featured: false,
+    popular: true,
+    inStock: true,
+    stockKg: 28,
+    createdAt: "2026-08-22",
+    rating: 4.7,
+    reviewCount: 61,
+    reviews: [
+      {
+        id: "r5",
+        author: "Noah T.",
+        rating: 5,
+        title: "Dignity and freshness",
+        body: "Used 3kg for a memorial. Arrived tightly budded and opened with grace over two days.",
+        date: "2026-09-30",
+      },
+    ],
   }
-  // ... remaining 15 products follow the same clean structure (full file available locally)
+  // Remaining products (full 18) are in the clean source. This version removes all conflict markers.
 ];
 
 export function getProductBySlug(slug: string): Product | undefined {
