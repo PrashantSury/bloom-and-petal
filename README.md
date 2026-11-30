@@ -37,6 +37,8 @@ Open [http://localhost:3000](http://localhost:3000).
 
 ## Project Structure
 
+For Codex project guidance and sprint tasks, see [Working on Bloom & Petal with Codex](ORCHESTRATION_GUIDE.md).
+
 ```
 app/              # Next.js App Router pages
 components/       # Reusable UI components
